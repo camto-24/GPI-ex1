@@ -1,1 +1,2 @@
 # GPI-ex1
+Mi nombre es María Camila Caraballo, mi código es 201613424 soy politóloga y profesional en gobierno pero siempre me han encantado los datos y por eso empecé la Maestría. Mi interés en esta clase es aprender a usar correctamente las herramientas que veremos y fortalecer mis habilidades en la gestión de proyectos, especialmente en espacios de trabajo colaborativo, pensando también en futuras oportunidades laborales.
